@@ -1,0 +1,130 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+  color: white;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.82)), url("img/fondo.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header {
+  padding: 40px 20px 10px;
+}
+
+h1 {
+  font-size: 3em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  margin: 0 0 20px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.rojo {
+  color: #d20400;
+}
+
+.descripcion {
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+section {
+  padding: 20px 20px;
+}
+
+/* Títulos de sección */
+h2 {
+  display: block;
+  width: fit-content;
+  margin: 15px auto;
+  border-bottom: 3px solid #d20400;
+  padding-bottom: 6px;
+}
+
+/* Planes */
+.mensualidades {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.mensualidad {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  border-top: 4px solid #d20400;
+  border-radius: 8px;
+  padding: 20px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Botones */
+.boton {
+  display: inline-block;
+  background: #d20400;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 5px;
+  transition: transform 0.2s;
+}
+
+.boton:hover {
+  transform: scale(1.1);
+}
+
+/* Carrusel */
+.carrusel {
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.pista {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.pista img {
+  min-width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+.flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 1.5em;
+  padding: 12px 14px;
+  cursor: pointer;
+}
+
+.flecha:hover {
+  background: #d20400;
+}
+
+.izquierda {
+  left: 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.derecha {
+  right: 0;
+  border-radius: 8px 0 0 8px;
+}
